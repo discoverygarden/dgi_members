@@ -119,7 +119,7 @@ class DgiMembersEntityOperations implements DgiMembersEntityOperationsInterface 
     if (!$query_parameter) {
       return NULL;
     }
-    $active_member_param = $this->requestStack->getCurrentRequest()->query->get($query_parameter);
+    $active_member_param = $this->requestStack->getCurrentRequest()?->query->get($query_parameter);
     if ($active_member_param === NULL) {
       return NULL;
     }
